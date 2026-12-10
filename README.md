@@ -1,9 +1,9 @@
 # Vivek Rathod
 
-**Cybersecurity Student · Offensive Security & SOC Operations Learner**  
+**Cybersecurity Student · Offensive Security, Ethical Hacking & SOC Operations Learner**  
 📍 Nashik, Maharashtra, India · 🌐 **[vivekrathod-portfolio.vercel.app](https://vivekrathod-portfolio.vercel.app/)**
 
-I am **Vivek Rathod**, a **B.Sc. Cyber Digital Science (2025–2028)** student at **Savitribai Phule Pune University (SPPU)** (K. K. Wagh College, Nashik) and a **Cybersecurity Intern at Bits and Bytes Services**. I focus on Offensive Security, Vulnerability Assessment, Networking, Linux Administration, and Defensive SOC Operations through hands-on labs and practical security tooling.
+I am **Vivek Rathod**, a **B.Sc. (Cyber and Digital Science) (2025–2028)** student at **K. K. Wagh Arts, Commerce, Science and Computer Science College, Nashik**, affiliated with **Savitribai Phule Pune University (SPPU)**, and a **Cybersecurity Intern at Bits and Bytes Services**. My core focus areas include **Cybersecurity, Ethical Hacking, Offensive Security, Vulnerability Assessment, Networking, Linux Administration, and Defensive SOC Operations**.
 
 ---
 
@@ -21,6 +21,7 @@ I am **Vivek Rathod**, a **B.Sc. Cyber Digital Science (2025–2028)** student a
 ## Connect & Verified Profiles
 
 - **Official Portfolio:** https://vivekrathod-portfolio.vercel.app/
+- **Education & Roadmap:** https://vivekrathod-portfolio.vercel.app/education
 - **Certifications (19):** https://vivekrathod-portfolio.vercel.app/certifications
 - **LinkedIn:** https://www.linkedin.com/in/vivek-rathod-06871335a/
 - **TryHackMe:** https://tryhackme.com/p/vivekkk20
