@@ -20,7 +20,7 @@ I am **Vivek Rathod**, a **B.Sc. (Cyber and Digital Science) (2025–2028)** stu
 
 ## Connect & Verified Profiles
 
-- **Official Portfolio:** https://vivekrathod-portfolio.vercel.app/
+- **Official Portfolio:** [Vivek Rathod — Official Portfolio](https://vivekrathod-portfolio.vercel.app/)
 - **Education & Roadmap:** https://vivekrathod-portfolio.vercel.app/education
 - **Certifications (19):** https://vivekrathod-portfolio.vercel.app/certifications
 - **LinkedIn:** https://www.linkedin.com/in/vivek-rathod-06871335a/
