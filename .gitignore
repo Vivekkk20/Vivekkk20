@@ -1,0 +1,12 @@
+# Private local files — never commit to public profile repository
+resume.pdf
+*.pdf
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+.env
+.env.*
