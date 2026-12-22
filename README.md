@@ -1,19 +1,30 @@
-<!-- Section 01: Professional Introduction -->
+<!-- Section 01: Professional Introduction (Layout A: Original Reel Style 5s Beside Intro) -->
 <p align="center">
   <img width="100%" src="assets/01-hero-banner.png" alt="Vivek Rathod — Cybersecurity & IT Operations Professional" />
 </p>
 
-<p align="center">
-  <a href="https://vivekrathod-portfolio.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=10B981&center=true&vCenter=true&width=760&lines=Cybersecurity+%26+IT+Operations+Professional;Offensive+%26+Defensive+Security;Networking+%26+System+Administration;Technical+%26+Desktop+Support" alt="Vivek Rathod — Cybersecurity & IT Operations Professional" />
-  </a>
-</p>
-
-<p align="center">
-  <strong>Vivek Rathod</strong> · <strong>Cybersecurity &amp; IT Operations Professional</strong><br />
-  <em>Securing Systems. Strengthening Networks. Enabling Technology.</em><br />
-  Nashik, Maharashtra, India · <a href="https://vivekrathod-portfolio.vercel.app/"><strong>Vivek Rathod — Official Portfolio</strong></a>
-</p>
+<table align="center">
+  <tr>
+    <td width="40%" align="center" valign="middle">
+      <img width="100%" src="assets/ascii-portrait.gif" alt="Vivek Rathod — Line-by-Line Terminal ASCII Portrait" />
+    </td>
+    <td width="60%" valign="middle">
+      <p>
+        <a href="https://vivekrathod-portfolio.vercel.app/">
+          <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=900&color=10B981&vCenter=true&width=520&lines=Cybersecurity+%26+IT+Operations+Professional;Red+Teaming+%7C+SOC+%7C+Digital+Forensics;Networking+%26+System+Administration" alt="Vivek Rathod — Cybersecurity & IT Operations Professional" />
+        </a>
+      </p>
+      <p>
+        <strong>Vivek Rathod</strong> · <strong>Cybersecurity &amp; IT Operations Professional</strong><br />
+        <em>Red Teaming | SOC | Digital Forensics | System Administration</em>
+      </p>
+      <p>
+        Nashik, Maharashtra, India · <strong>GitHub:</strong> <code>Vivekkk20</code><br />
+        <a href="https://vivekrathod-portfolio.vercel.app/"><strong>Vivek Rathod — Official Portfolio</strong></a>
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
